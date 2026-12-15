@@ -1,0 +1,5 @@
+TITLE: Login to the admin account
+
+user story: As an Admin i want to login to the admin account so that i can securely access the admin dashboard and system controls
+
+acceptance critaria:Valid credentials open the admin dashboard; repeated failed attempts lock the account temporarily
