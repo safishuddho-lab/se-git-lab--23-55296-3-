@@ -1,0 +1,5 @@
+TITLE:manage user accounts
+
+USER STORY:As An Admin i want to monitor real-time student data so that I can add, edit, suspend or remove student, employer and supervisor accounts
+
+Acceptance Criteria: Changes are saved; a suspended or removed user cannot log in
